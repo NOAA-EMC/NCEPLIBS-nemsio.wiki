@@ -8,7 +8,7 @@ Welcome to the NCEPLIBS-nemsio wiki!
 
 * We have three build/compiling scripts: (1) original scripts; (2) NCO EE2 unified scripts; (3) cmake scripts.
 
-=====================================================================
+========================================================
 
 The branch setup is mainly follow the gitflow method
 
@@ -29,4 +29,4 @@ The branch setup is mainly follow the gitflow method
 
  The changes in master branch has been merged into the ufs_release_v1.0. Therefore, all branches are on the same step.
 
-===================================================================
+=======================================================
